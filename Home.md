@@ -36,6 +36,19 @@ Restart the samba:
 ```
 sudo service smbd restart
 ```
+### Cuda Examples
+
+Installing
+```
+mkdir ~/samples
+/usr/local/cuda/bin/cuda-install-samples-10.0.sh ~/samples
+cd ~/NVIDIA_CUDA-10.0_Samples/
+make
+cd bin/aarch64/linux/release
+./matrixMul
+```
+
+### PYTHON
 
 To install pip
 ```
