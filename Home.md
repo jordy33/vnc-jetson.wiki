@@ -32,6 +32,11 @@ valid users = <user_name>
 read only = no
 ```
 
+Restart the samba:
+```
+sudo service smbd restart
+```
+
 To install pip
 ```
 sudo apt-get update 
