@@ -55,6 +55,7 @@ To install pip
 sudo apt-get update 
 sudo apt-get install curl
 curl "https://bootstrap.pypa.io/get-pip.py" -o "get-pip.py"
+sudo python3 get-pip.py
 ```
 
 Install imutils
